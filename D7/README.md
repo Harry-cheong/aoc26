@@ -1,8 +1,9 @@
-# Day 7: Advent Of Code Solution
+# Advent Of Code Day 7: Lava Flows
 
 ## Part 1: SHOVEL
 
 **Status: Solved**
+
 **Approach: Brute Force**
 
 Looking at the sample, we can categorise the instructions into 3 types
@@ -23,6 +24,7 @@ An easy way to categorise it is by the number of parts after splitting the strin
 ## Part 2: X
 
 **Status: Unsolved**
+
 **Approach: ?**
 
 After performing part 1, 453 instructions are left. If we look at the instructions closely, instructions can actually be solved indirectly. A simple example to illustrate this is:
@@ -35,7 +37,7 @@ B is (-2, 3) from C
 
 A, B and C can be solved algebraically.
 
-### Attempt 1
+### ❌ Attempt 1
 
 **Approach: Brute Force**
 
@@ -46,7 +48,7 @@ My first intuition is to find cases where the following conditions below are met
 
 However, no further progress is possible. Likely because the relationships between points can go further than 2 statements.
 
-### Attempt 2
+### ❌ Attempt 2
 
 **Approach: Symbolic Substitution**
 
@@ -56,4 +58,4 @@ My second attempt takes it one step further.
 2. Follow the instructions and find the coordinates of other points. Each point can be represented in a linear equation a*X + c. Repeat this process until no further equation can be written
 3. If one point has a known coordinate, we can solve for X and find all other points.
 
-However, no further progress is made. I believe one unknown may not sufficient, instead we have to deal with multiple unknowns and a system of linear equations.
+However, no further progress is made. I believe one unknown may not be sufficient, instead we have to deal with multiple unknowns and a system of linear equations.
